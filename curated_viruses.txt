@@ -64,7 +64,7 @@
 1623310	Tataguine virus
 2609058	Baakal virus
 629726	Alenquer virus
-629725	Chandiru virus
+629725	Candiru virus
 629727	Chagres virus
 1649829	Cocle virus
 1000646	Echarate virus
@@ -120,7 +120,7 @@
 59304	Una virus
 60877	Tonate virus
 2083199	Mosso das Pedras virus
-2169701	Onyong-nyong virus
+2169701	O'nyong-nyong virus
 3052230	Hepatitis C virus
 3052236	Hepacivirus B
 1805494	Bamaga virus
@@ -209,8 +209,8 @@
 10376	Epstein-Barr virus
 3050300	Kaposi's sarcoma herpesvirus
 1891762	BK virus
-10632	John-Cunningham virus
-10566	Human Papilloma virus
+10632	John Cunningham virus
+10566	Human papillomavirus
 1511891	Adeno-associated virus
 10243	Cowpox
 10244	Monkeypox

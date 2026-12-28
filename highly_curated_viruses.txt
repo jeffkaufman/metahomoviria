@@ -5,7 +5,7 @@
 11292	Rabies
 1980413	Hantavirus
 11320	Influenza A
-11520	Infulenza B
+11520	Influenza B
 10912	Rotavirus
 11041	Rubella (German Measles)
 291484	Hepatitis E (HEV)
@@ -24,7 +24,7 @@
 147711	Rhinovirus
 12092	Hepatovirus A (Hepatitis A)
 11676	AIDS (HIV)
-10407	Hepatitis B (HEV)
+10407	Hepatitis B (HBV)
 3050292	Herpes simplex virus 1 (HSV-1)
 10335	Varicella zoster virus (Chickenpox and Shingles)
 10358	Cytomegalovirus (CMV)
@@ -35,7 +35,7 @@
 12643	ECTV (Mousepox)
 10508	Adenovirus
 12475	Hepatitis Delta Virus (Hepatitis D)
-10566	Human Papilloma virus (HPV)
+10566	Human papillomavirus (HPV)
 46839	Colorado tick fever virus (CTF)
 11083	Powassan virus (POW)
 33727	Marburg virus (MVD)

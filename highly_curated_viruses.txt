@@ -32,7 +32,6 @@
 10243	CPXV (Cowpox)
 10244	Monkeypox virus (Mpox)
 10255	Variola (Smallpox)
-12643	ECTV (Mousepox)
 10508	Adenovirus
 12475	Hepatitis Delta Virus (Hepatitis D)
 10566	Human papillomavirus (HPV)
@@ -40,3 +39,30 @@
 11083	Powassan virus (POW)
 33727	Marburg virus (MVD)
 37124	Chikungunya virus
+3050293	Herpes simplex virus 2 (HSV-2)
+31631	Human coronavirus OC43 (Common Cold)
+11137	Human coronavirus 229E (Common Cold)
+277944	Human coronavirus NL63 (Common Cold)
+290028	Human coronavirus HKU1 (Common Cold)
+12730	Human parainfluenza virus 1 (HPIV-1)
+2560525	Human parainfluenza virus 2 (HPIV-2)
+162145	Human metapneumovirus (HMPV)
+138948	Coxsackievirus A (Hand, Foot and Mouth Disease)
+3052310	Lassa virus
+3052225	Nipah virus
+11072	Japanese encephalitis virus
+11084	Tick-borne encephalitis virus
+3052518	Crimean-Congo hemorrhagic fever virus (CCHF)
+11588	Rift Valley fever virus
+11908	Human T-lymphotropic virus 1 (HTLV-1)
+10798	Parvovirus B19 (Fifth Disease)
+3050300	Kaposi's sarcoma herpesvirus (HHV-8)
+40272	Roseolovirus (Roseola)
+10279	Molluscum contagiosum virus
+10245	Vaccinia virus (Smallpox Vaccine)
+10632	JC virus
+1891762	BK virus
+39733	Astrovirus
+95341	Sapovirus
+118655	Oropouche virus
+11080	Saint Louis encephalitis virus
